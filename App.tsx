@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import Layout from './components/Layout';
-import Dashboard from './components/Dashboard';
-import ProductList from './components/ProductList';
-import StockManager from './components/StockManager';
-import POS from './components/POS';
-import SalesHistory from './components/SalesHistory';
+import Layout from './Layout';
+import Dashboard from './Dashboard';
+import ProductList from './ProductList';
+import StockManager from './StockManager';
+import POS from './POS';
+import SalesHistory from './SalesHistory';
 import { Database } from './types';
-import { loadDatabase, saveDatabase } from './services/database';
+import { loadDatabase, saveDatabase } from './database';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -49,7 +49,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <Layout activeTab={activeTab} onTabChange={setActiveTab} db={db}>
+    <Layout activeTab={activeTab} onTabChange={setActiveTab} db={db} onUpdateDb={handleUpdateDb}>
       {renderContent()}
     </Layout>
   );
