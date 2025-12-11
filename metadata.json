@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Estoque Inteligente",
+  "description": "Sistema de gestão de estoque e vendas integrado, baseado na estrutura de planilhas Google Sheets. Mobile-first, simples e eficiente.",
+  "requestFramePermissions": []
+}
